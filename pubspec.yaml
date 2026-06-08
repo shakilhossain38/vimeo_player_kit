@@ -1,6 +1,6 @@
 name: vimeo_player_kit
 description: A customizable Vimeo video player for Flutter. Embeds Vimeo video player using WebViews. Supports autoplay, loop, mute, custom colors, and scroll pass-through.
-version: 0.1.0
+version: 0.0.2
 repository: https://github.com/shakilhossain38/vimeo_player_kit
 issue_tracker: https://github.com/shakilhossain38/vimeo_player_kit/issues
 

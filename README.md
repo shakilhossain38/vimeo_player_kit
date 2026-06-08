@@ -25,7 +25,7 @@ Add `vimeo_player_kit` to your `pubspec.yaml` dependencies:
 
 ```yaml
 dependencies:
-  vimeo_player_kit: ^0.1.0
+  vimeo_player_kit: ^0.0.2
 ```
 
 ### Platform Setup

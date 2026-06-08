@@ -1,4 +1,4 @@
-## 0.1.0
+## 0.0.2
 
 * **Breaking Change**: Changed the main constructor argument from `url` to `videoId` directly.
 * **Bug Fix (macOS)**: Added client network entitlements allowing media playback to work on macOS builds.
