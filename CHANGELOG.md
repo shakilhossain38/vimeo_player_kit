@@ -1,8 +1,11 @@
+## 0.1.0
+
+* **Breaking Change**: Changed the main constructor argument from `url` to `videoId` directly.
+* **Bug Fix (macOS)**: Added client network entitlements allowing media playback to work on macOS builds.
+* **Bug Fix (Scrolling)**: Added `ignorePointer` parameter and disabled internal WebView scrolling inside `InAppWebViewSettings` to prevent scroll-wheel trapping inside parent lists on desktop.
+* **API Cleanups**: Removed deprecated `showPortrait` and `showByline` parameters.
+* **Documentation**: Documented public API components matching 150/160 pub points criteria.
+
 ## 0.0.1
 
-* Initial release of `vimeo_player_kit` package.
-* Implemented `VimeoPlayer` widget using `flutter_inappwebview` to play videos by Vimeo Video ID.
-* Added support for iframe query parameters: `autoPlay`, `loop`, `muted`, `showTitle`, `backgroundMode`, `playsInline`, `enablePip`, `showSpeed`, and custom control branding `color`.
-* Provided static URL to ID parsing utility: `VimeoPlayerState.extractVimeoId(url)`.
-* Resolved scrolling conflict issues inside parent list layout controls using `ignorePointer` parameter.
-* Added support for iOS, Android, macOS, and Web.
+* Initial release.
